@@ -11,7 +11,7 @@ The phone boots the iOS 26.6.2 userland identifying itself as an iPhone 11 (`iPh
 
 | Area | State |
 | --- | --- |
-| Boot, home screen, apps, widgets | works |
+| Boot, home screen, apps, icons, widgets | works; occasional freezes, and boot takes several minutes |
 | GPU | Adreno 630 through Mesa; visual glitches and uneven frame rate remain |
 | Wi-Fi | connects; does not rejoin by itself after a reboot |
 | Location, Weather app | works, loads slowly |
