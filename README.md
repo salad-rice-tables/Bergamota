@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="tools/identity/beryl.png" width="260" alt="Isaac Newton in sunglasses">
+</p>
+
 # Beryl
 
 **Apple's iOS 26 on a Xiaomi Poco F1** (`beryllium`, Snapdragon 845, 6 GB). An experimental hobby port.
@@ -42,6 +46,8 @@ This is a fork. Most of the work it stands on is other people's:
 - [ry-diffusion/Chlorophyll](https://github.com/ry-diffusion/Chlorophyll): GPU acceleration
 - [lxsc-zk/polaris-ios26](https://github.com/lxsc-zk/polaris-ios26): reference for iOS 26 on Snapdragon 845
 - [youzjuzi/dipper-xnu](https://github.com/youzjuzi/dipper-xnu): reference for brightness handling
+
+Portrait: after Godfrey Kneller's 1689 painting of Isaac Newton (public domain), halftone by Bergamota, sunglasses added.
 
 ## Licence
 
