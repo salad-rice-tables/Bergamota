@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="tools/identity/beryl.png" width="260" alt="Beryl: iOS 26, Isaac Newton in sunglasses">
+  <img src="tools/identity/beryl-26.png" width="260" alt="Beryl: iOS 26, Isaac Newton in sunglasses">
 </p>
 
 # Beryl
